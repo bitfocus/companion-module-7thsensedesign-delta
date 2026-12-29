@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "7thsensedesign-delta",
+	"name": "7thsensedesign-delta",
+	"shortname": "delta",
+	"description": "Controls 7thSense Delta media servers",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-7thsensedesign-delta.git",
+	"bugs": "https://github.com/bitfocus/companion-module-7thsensedesign-delta/issues",
+	"maintainers": [
+		{
+			"name": "Per Røine",
+			"email": "per.roine@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": ["7thsensedelta"],
+	"manufacturer": "7thSense Design",
+	"products": ["Delta Media Server"],
+	"keywords": ["Media server"]
+}
